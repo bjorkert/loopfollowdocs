@@ -927,12 +927,11 @@
 </ul>
 <h3 id="other-differences">Other Differences<a class="headerlink" href="#other-differences" title="Link to this section for reference">¶</a></h3>
 <ul>
-<li>The <em><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></em> address must start with <code>https://</code>, as on the <em>iPhone</em>.</li>
 <li><a href="../../privacy/lf-telemetry/">Anonymous Telemetry</a> works the same way, but the install identifier is a random number created by <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em>, and the device is reported as maker and model with the <em>Android</em> version. It is reset when the app is uninstalled.</li>
 </ul>
 <hr/>
 <h2 id="build-loopfollow-for-android">Build <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> for <em>Android</em><a class="headerlink" href="#build-loopfollow-for-android" title="Link to this section for reference">¶</a></h2>
-<p>The steps below create your own private copy of the <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> builder in <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, give it your signing key, build the app, and install it. It takes about 10 minutes the first time. Each later build is one button.</p>
+<p>The steps below create your own private copy of the <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> builder in <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>, give it your signing key, build the app, and install it. It takes about 10 minutes the first time. Each later build is <a href="#updating-loopfollow">one button</a>.</p>
 <p>You do <strong>not</strong> <abbr title="a copy of code in a github repository other than the original">fork</abbr> <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em>. The source code is downloaded from <a href="https://github.com/loopandlearn/LoopFollowAndroid" target="_blank">loopandlearn/LoopFollowAndroid</a> at every build.</p>
 <div class="admonition warning">
 <p class="admonition-title">Your build <abbr title="contains project files and each file's revision history">repository</abbr> must stay private</p>
@@ -1097,7 +1096,7 @@
 <li><strong>Watches without a rotating crown or bezel</strong> confirm insulin with a <em>Send</em> button followed by the watch PIN or pattern.</li>
 <li><strong>Complications</strong>: a short one (BG, with trend and minutes as a small title) and a long one (BG, trend, change and minutes). The watch face chooses the colors, so there is no graph, range color or strike-through for old readings; check the minutes.</li>
 <li><strong>Turn off watch commands</strong> in <em>Remote Settings</em> with <em>Allow Commands from the Watch</em>.</li>
-<li><strong>Without the phone</strong> the watch fetches and sends on its own as described on the <em>Apple Watch</em> page. <em>Android</em> has no <em><abbr title="a service that runs online around the clock, watches one person's glucose data and sends alarms, the badge and the Live Activity to the family's phones">LF Hub</abbr></em>, so the watch always tries the phone first.</li>
+<li><strong>Without the phone</strong> the watch fetches and sends on its own as described on the <a href="../../setup/apple-watch/"><em>Apple Watch</em> page</a>. <em>Android</em> has no <em><abbr title="a service that runs online around the clock, watches one person's glucose data and sends alarms, the badge and the Live Activity to the family's phones">LF Hub</abbr></em>, so the watch always tries the phone first.</li>
 </ul>
 <div hidden="" id="lfab-msgs">
 <span data-lfab-msg="copied">Long code copied: paste it in the big "Secret" box, then tap "Add secret".</span>
