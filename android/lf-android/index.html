@@ -5,7 +5,7 @@
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
 <meta content="Documentation of LoopFollow, a companion for Loop and Trio AID systems for iOS." name="description"/>
 <meta content="Loop and Learn" name="author"/>
-<link href="https://bjorkert.github.io/loopfollowdocs/android/lf-android/" rel="canonical"/>
+<link href="https://loopfollowdocs.org/android/lf-android/" rel="canonical"/>
 <link href="../../build/lf-browser-build/" rel="prev"/>
 <link href="../../privacy/lf-telemetry/" rel="next"/>
 <link href="../../assets/images/favicon.ico" rel="icon"/>
@@ -392,10 +392,19 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#live-activity-is-a-notification">
+<a class="md-nav__link" href="#persistent-glucose-notification">
 <span class="md-ellipsis">
       
-        Live Activity is a Notification
+        Persistent Glucose Notification
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#widget-and-screensaver">
+<span class="md-ellipsis">
+      
+        Widget and Screensaver
       
     </span>
 </a>
@@ -508,6 +517,46 @@
 <span class="md-ellipsis">
       
         Updating LoopFollow
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#wear-os-watch">
+<span class="md-ellipsis">
+      
+        Wear OS Watch
+      
+    </span>
+</a>
+<nav aria-label="Wear OS Watch" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#requirements_1">
+<span class="md-ellipsis">
+      
+        Requirements
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#install-the-watch-app">
+<span class="md-ellipsis">
+      
+        Install the Watch App
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#differences-from-the-apple-watch-app">
+<span class="md-ellipsis">
+      
+        Differences from the Apple Watch App
       
     </span>
 </a>
@@ -629,10 +678,19 @@
 </a>
 </li>
 <li class="md-nav__item">
-<a class="md-nav__link" href="#live-activity-is-a-notification">
+<a class="md-nav__link" href="#persistent-glucose-notification">
 <span class="md-ellipsis">
       
-        Live Activity is a Notification
+        Persistent Glucose Notification
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#widget-and-screensaver">
+<span class="md-ellipsis">
+      
+        Widget and Screensaver
       
     </span>
 </a>
@@ -752,6 +810,46 @@
 </ul>
 </nav>
 </li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#wear-os-watch">
+<span class="md-ellipsis">
+      
+        Wear OS Watch
+      
+    </span>
+</a>
+<nav aria-label="Wear OS Watch" class="md-nav">
+<ul class="md-nav__list">
+<li class="md-nav__item">
+<a class="md-nav__link" href="#requirements_1">
+<span class="md-ellipsis">
+      
+        Requirements
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#install-the-watch-app">
+<span class="md-ellipsis">
+      
+        Install the Watch App
+      
+    </span>
+</a>
+</li>
+<li class="md-nav__item">
+<a class="md-nav__link" href="#differences-from-the-apple-watch-app">
+<span class="md-ellipsis">
+      
+        Differences from the Apple Watch App
+      
+    </span>
+</a>
+</li>
+</ul>
+</nav>
+</li>
 </ul>
 </nav>
 </div>
@@ -777,21 +875,27 @@
 <li>A free <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> account</li>
 <li>A web browser: <em>Chrome</em> on your phone or any browser on a computer</li>
 </ul>
-<p>You do not need an <em>Apple</em> developer account, a computer or any program to build <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> for <em>Android</em>.</p>
+<p>You do not need an <em>Apple Developer</em> account, a computer or any program to build <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> for <em>Android</em>.</p>
 <hr/>
 <h2 id="what-is-different-from-the-iphone-app">What is Different from the <em>iPhone</em> App<a class="headerlink" href="#what-is-different-from-the-iphone-app" title="Link to this section for reference">¶</a></h2>
 <p>Most of the app looks and works the same as on an <em>iPhone</em>. These are the differences you will notice.</p>
 <h3 id="not-available-on-android">Not Available on <em>Android</em><a class="headerlink" href="#not-available-on-android" title="Link to this section for reference">¶</a></h3>
 <ul>
-<li><em>Apple Watch</em>, <em>CarPlay</em>, widgets, the <em>Dynamic Island</em> and the app badge</li>
+<li><em>CarPlay</em>, the <em>Dynamic Island</em> and the app badge (the <em>Apple Watch</em> app has a <em>Wear OS</em> counterpart, see <a href="#wear-os-watch"><em>Wear OS</em> Watch</a>)</li>
 <li>The calendar and contact-image features</li>
 <li><em><abbr title="a service that runs online around the clock, watches one person's glucose data and sends alarms, the badge and the Live Activity to the family's phones">LF Hub</abbr></em></li>
 </ul>
-<h3 id="live-activity-is-a-notification">Live Activity is a Notification<a class="headerlink" href="#live-activity-is-a-notification" title="Link to this section for reference">¶</a></h3>
-<p>On <em>Android</em>, the Live Activity card is shown as a notification that stays while <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> runs. It is updated by the app itself each time new data arrives, so there is no "Tap to update" and no renewal every 8 hours.</p>
+<h3 id="persistent-glucose-notification">Persistent Glucose Notification<a class="headerlink" href="#persistent-glucose-notification" title="Link to this section for reference">¶</a></h3>
+<p>On <em>Android</em>, <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> shows your glucose information in a notification that stays while the app is running. The notification is updated automatically whenever new glucose data arrives. Its settings are under <em>Settings</em> &gt; <em>Live Activity</em>, the same name as on the <em>iPhone</em>.</p>
 <ul>
-<li>It is on by default. If you turn the Live Activity off, a small notification with only the app name stays: <em>Android</em> requires one for an app that keeps running in the background.</li>
-<li>A glucose reading that is 12 minutes old or older is shown struck through.</li>
+<li>The notification is on by default. If you turn it off, <em>Android</em> still shows a small notification with only the app name. <em>Android</em> requires this for apps that keep running in the background.</li>
+<li>Glucose readings that are 12 minutes old or older are shown with a strikethrough.</li>
+<li>On <em>Android</em> 16 and newer, glucose and trend are also shown in a small chip in the status bar.</li>
+</ul>
+<h3 id="widget-and-screensaver">Widget and Screensaver<a class="headerlink" href="#widget-and-screensaver" title="Link to this section for reference">¶</a></h3>
+<ul>
+<li>The <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> widget shows glucose, trend, change and the age of the reading on the home screen, and on the lock screen on phones that allow lock screen widgets. Touch and hold an empty spot on the home screen, choose <em>Widgets</em> and pick <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em>.</li>
+<li>The <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> screensaver shows the same in large type while the phone is charging. Choose it in the phone's display settings under <em>Screen saver</em>. Not all phones have screensavers.</li>
 </ul>
 <h3 id="keeping-loopfollow-running">Keeping <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> Running<a class="headerlink" href="#keeping-loopfollow-running" title="Link to this section for reference">¶</a></h3>
 <p><em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> keeps running in the background so it can download data and sound alarms. <em>Android</em> phones can still stop or delay apps to save battery.</p>
@@ -809,14 +913,16 @@
 <h3 id="remote-control">Remote Control<a class="headerlink" href="#remote-control" title="Link to this section for reference">¶</a></h3>
 <p>Remote control of <em><abbr title="With a capital L, Loop is one of several do-it-yourself artificial pancreas systems">Loop</abbr></em> and <em><abbr title="an iOS app that implements the OpenAPS (oref) algorithm on an iPhone">Trio</abbr></em> works, with these differences:</p>
 <ul>
-<li>You always enter the APNS Key ID and APNS Key in the remote settings, since the <em>Android</em> app is not built with an <em>Apple</em> developer account. See <a href="../../remote/remote-control-overview/">Remote Control Overview</a>.</li>
+<li>You always enter the APNS Key ID and APNS Key in the remote settings, since the <em>Android</em> app is not built with an <em>Apple Developer</em> account. See <a href="../../remote/remote-control-overview/">Remote Control Overview</a>.</li>
 <li>The <em>Android</em> app cannot receive the confirmation that <em><abbr title="With a capital L, Loop is one of several do-it-yourself artificial pancreas systems">Loop</abbr></em> or <em><abbr title="an iOS app that implements the OpenAPS (oref) algorithm on an iPhone">Trio</abbr></em> sends back. After you send a command, <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> shows "Command Sent", and the result shows once <em><abbr title="With a capital L, Loop is one of several do-it-yourself artificial pancreas systems">Loop</abbr></em> or <em><abbr title="an iOS app that implements the OpenAPS (oref) algorithm on an iPhone">Trio</abbr></em> uploads it to <em><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></em>. <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> checks <em><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></em> more often for a while after each command.</li>
-<li>Editing or deleting a meal or carb entry, and switching a <em><abbr title="With a capital L, Loop is one of several do-it-yourself artificial pancreas systems">Loop</abbr></em> profile, have no "waiting" state. Check the result in <em><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></em> data before you send the command again.</li>
+<li>Editing or deleting a meal or carb entry, and switching a profile, have no "waiting" state. Check the result in <em><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></em> data before you send the command again.</li>
 </ul>
 <h3 id="your-settings-and-passwords">Your Settings and Passwords<a class="headerlink" href="#your-settings-and-passwords" title="Link to this section for reference">¶</a></h3>
 <ul>
 <li>The <em><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></em> token, <em>Dexcom</em> password, APNS keys and other secrets are stored encrypted on the phone.</li>
-<li><em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> data is not included in <em>Android</em> backups or in a transfer to a new phone. To move to a new phone, or to keep a copy of your settings, use <em>Settings</em> &gt; <em>Import/Export</em> and the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code. The <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code holds your secrets: keep it private.</li>
+<li><em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> data is not included in <em>Android</em> backups or in a transfer to a new phone. To move to a new phone, or to keep a copy of your settings, use <em>Settings</em> &gt; <em>Import/Export</em> and the <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> codes. The <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> codes hold your secrets: keep them private.</li>
+<li>Settings are exported in parts: <em><abbr title="a personal website used to view your glucose and diabetes management data.">Nightscout</abbr></em>, <em>Dexcom Share</em>, remote, APNS and alarm settings. Export and scan each part you use.</li>
+<li>The <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code is scanned with the camera of the phone that receives the settings, so it must be shown on another screen. Moving to a new build on the same phone? Take a picture of each <abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> code first, and show it on a computer or another device while you scan it.</li>
 <li><abbr title="a machine-readable code consisting of an array of black and white squares">QR</abbr> codes made on an <em>iPhone</em> work on <em>Android</em>, and the other way around.</li>
 </ul>
 <h3 id="other-differences">Other Differences<a class="headerlink" href="#other-differences" title="Link to this section for reference">¶</a></h3>
@@ -844,8 +950,12 @@
 <span class="lfab-msg" id="lfab-userMsg"></span></p>
 <p>Use your username, shown in your <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> profile, not your email.</p>
 <p><label class="lfab-label" for="lfab-repo">Name of your <abbr title="contains project files and each file's revision history">repository</abbr></label>
-<input class="lfab-input" id="lfab-repo" placeholder="my-loopfollow" spellcheck="false" type="text"/></p>
-<p>Keep the suggestion. Already created your <abbr title="contains project files and each file's revision history">repository</abbr> with another name? Type that exact name here.</p>
+<input class="lfab-input" id="lfab-repo" placeholder="my-loopfollow-android" spellcheck="false" type="text"/></p>
+<p>Keep the suggestion. It has <em>android</em> in the name, so you can tell it apart from a <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> <abbr title="a copy of code in a github repository other than the original">fork</abbr> for the <em>iPhone</em> in the same account. Already created your <abbr title="contains project files and each file's revision history">repository</abbr> with another name? Type that exact name here.</p>
+<details class="note">
+<summary>Rename an existing <abbr title="contains project files and each file's revision history">repository</abbr></summary>
+<p>You can rename your build <abbr title="contains project files and each file's revision history">repository</abbr> in <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em>: open it, then <em>Settings</em> &gt; <em>General</em> &gt; <em>Repository name</em>. The key secret and your builds stay. Type the new name above afterwards, so the buttons on this page open the right <abbr title="contains project files and each file's revision history">repository</abbr>.</p>
+</details>
 <p>Your <abbr title="contains project files and each file's revision history">repository</abbr>: <code class="lfab-repoUrl"></code></p>
 <p><a class="lfab-btn" href="https://github.com/new" id="lfab-createRepo" rel="noopener" target="_blank">Create my private <abbr title="contains project files and each file's revision history">repository</abbr></a></p>
 <p>On the <em><abbr title="an online service for storing repositories, accessible from a browser">GitHub</abbr></em> page that opens, everything is already filled in: the template <code>loopandlearn/LoopFollowAndroid-Builder</code>, your account as owner, the name, and <strong>Private</strong>. Do not change anything, and leave <strong>Include all branches</strong> unticked.</p>
@@ -930,7 +1040,7 @@
 <h3 id="build-step-4">Step 4 – Build the App<a class="headerlink" href="#build-step-4" title="Link to this section for reference">¶</a></h3>
 <ol>
 <li><a class="lfab-btn" href="#build-step-1" id="lfab-openActions" rel="noopener" target="_blank">Open the build page</a> of <code class="lfab-repoUrl"></code></li>
-<li>If asked, click the green button to enable workflows. Use <strong>Build <abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></strong> in the list. Ignore <strong><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr> Builder</strong>: it holds the build steps and has no <strong>Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr></strong> button.</li>
+<li>Check that the page shows your <em>Android</em> build <abbr title="contains project files and each file's revision history">repository</abbr>, not a <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> <abbr title="a copy of code in a github repository other than the original">fork</abbr> for the <em>iPhone</em>. If asked, click the green button to enable workflows. Use <strong>Build <abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></strong> in the list. Ignore <strong><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr> Builder</strong>: it holds the build steps and has no <strong>Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr></strong> button.</li>
 <li>Click <strong>Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr></strong>. Check the choices, then click the green <strong>Run <abbr title="a set of instructions to GitHub to perform an action; the instruction files are found in the .github/workflows folder of the repository">workflow</abbr></strong> button:<ul>
 <li><strong><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr> version</strong>: keep <code>main</code>, the released version.
   <code>dev</code> builds the development version, where new features are tested before a release. It is for experienced users and has minimal support. To go back from <code>dev</code> to <code>main</code>, wait until <code>main</code> has a newer version, or export your settings and uninstall first: <em>Android</em> does not install an older version over a newer one.</li>
@@ -956,6 +1066,39 @@
 <p>The app is kept on the build page for 14 days. It is not shown under <em>Code</em> in your <abbr title="contains project files and each file's revision history">repository</abbr>.</p>
 <h3 id="updating-loopfollow">Updating <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em><a class="headerlink" href="#updating-loopfollow" title="Link to this section for reference">¶</a></h3>
 <p>When a new version is released, open the build page from step 4 and run <strong>Build <abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></strong> again, then install it as in step 5. With the same key, the new version installs over the old one and keeps your settings. Your <abbr title="contains project files and each file's revision history">repository</abbr> never builds anything by itself.</p>
+<h2 id="wear-os-watch"><em>Wear OS</em> Watch<a class="headerlink" href="#wear-os-watch" title="Link to this section for reference">¶</a></h2>
+<p><em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> has a watch app for <em>Wear OS</em> 3 or newer (for example <em>Pixel Watch</em> and <em>Galaxy Watch</em> 4 or newer). It shows the same pages as the <a href="../../setup/apple-watch/"><em>Apple Watch</em> app</a>: glucose, graph, statistics and the info table, plus a complication for your watch face, and it can send the same remote commands. Read that page for how the pages and commands work; the differences on <em>Wear OS</em> are listed below.</p>
+<div class="admonition warning">
+<p class="admonition-title">Not medical advice</p>
+<p>Remote commands from the watch can deliver insulin. Use them the same way you would from the phone, and follow the guidance of your diabetes care team.</p>
+</div>
+<h3 id="requirements_1">Requirements<a class="headerlink" href="#requirements_1" title="Link to this section for reference">¶</a></h3>
+<ul>
+<li>The watch is paired with the phone in the <em>Wear OS</em> app (or the <em>Galaxy Wearable</em> app).</li>
+<li>The watch app and the phone app come from the <strong>same build</strong>, made with the same key. The watch only talks to a <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> signed with the same key.</li>
+<li>A screen lock (PIN or pattern) on the watch, if you want to send insulin from it.</li>
+</ul>
+<h3 id="install-the-watch-app">Install the Watch App<a class="headerlink" href="#install-the-watch-app" title="Link to this section for reference">¶</a></h3>
+<p>The build page has a second download, <strong>⌚ <abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr> for Wear OS</strong>. There is no <em>Play Store</em> version, so the file is installed on the watch from a computer, or with a sideloading app on the phone. Both use the watch's developer settings:</p>
+<ol>
+<li>On the watch, open <em>Settings</em> &gt; <em>System</em> &gt; <em>About</em> (or <em>Software information</em>) and tap <em>Build number</em> 7 times to turn on the developer options.</li>
+<li>In <em>Settings</em> &gt; <em>Developer options</em>, turn on <em>ADB debugging</em> and <em>Wireless debugging</em>. The watch and the computer (or phone) must be on the same Wi-Fi.</li>
+<li>Install the file:<ul>
+<li><strong>From a computer</strong> with <em>adb</em> (<a href="https://developer.android.com/tools/releases/platform-tools" target="_blank">Android platform tools</a>): tap <em>Pair new device</em> under <em>Wireless debugging</em> on the watch, then run <code>adb pair &lt;address shown&gt; &lt;code shown&gt;</code>, <code>adb connect &lt;address shown under Wireless debugging&gt;</code> and <code>adb install loopfollow-watch-&lt;version&gt;.apk</code>.</li>
+<li><strong>With a sideloading app</strong> on the phone: follow that app's steps to connect to the watch over <em>Wireless debugging</em>, then choose the downloaded watch file.</li>
+</ul>
+</li>
+<li>Turn <em>ADB debugging</em> off again on the watch when you are done.</li>
+</ol>
+<p>Update the watch app each time you update <em><abbr title="LoopFollow combines custom alerts and display from many open-source apps such as Loop, Trio and Nightscout">LoopFollow</abbr></em> on the phone, with the watch file from the same build.</p>
+<h3 id="differences-from-the-apple-watch-app">Differences from the <em>Apple Watch</em> App<a class="headerlink" href="#differences-from-the-apple-watch-app" title="Link to this section for reference">¶</a></h3>
+<ul>
+<li><strong>Confirming insulin</strong>: turn the crown (or the rotating bezel) one full turn in one direction; turning back takes the progress away, and a partial turn starts over after a 3-second pause. The watch must have a screen lock and be unlocked. When the watch can tell that it is on your wrist, the bolus is sent right after the turn; otherwise it asks for your watch PIN or pattern as well.</li>
+<li><strong>Watches without a rotating crown or bezel</strong> confirm insulin with a <em>Send</em> button followed by the watch PIN or pattern.</li>
+<li><strong>Complications</strong>: a short one (BG, with trend and minutes as a small title) and a long one (BG, trend, change and minutes). The watch face chooses the colors, so there is no graph, range color or strike-through for old readings; check the minutes.</li>
+<li><strong>Turn off watch commands</strong> in <em>Remote Settings</em> with <em>Allow Commands from the Watch</em>.</li>
+<li><strong>Without the phone</strong> the watch fetches and sends on its own as described on the <em>Apple Watch</em> page. <em>Android</em> has no <em><abbr title="a service that runs online around the clock, watches one person's glucose data and sends alarms, the badge and the Live Activity to the family's phones">LF Hub</abbr></em>, so the watch always tries the phone first.</li>
+</ul>
 <div hidden="" id="lfab-msgs">
 <span data-lfab-msg="copied">Long code copied: paste it in the big "Secret" box, then tap "Add secret".</span>
 <span data-lfab-msg="copiedName">Name copied: paste it in the small "Name" field.</span>
